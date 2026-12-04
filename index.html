@@ -94,7 +94,9 @@ input[type=search]:focus-visible,select:focus-visible,textarea:focus-visible,but
 .panel{background:var(--panel);border-radius:12px;padding:clamp(16px,2.4vw,28px);border:1px solid var(--line);border-top:6px solid var(--red)}
 .lbl{font-size:15px;color:var(--mute);margin:0}
 .itm{margin:0 0 6px;font-weight:600}
-.big{font-weight:800;font-size:clamp(52px,7vw,78px);margin:2px 0 0;white-space:nowrap;color:var(--redt)}
+.big{font-weight:800;font-size:clamp(34px,5vw,60px);margin:2px 0 0;white-space:nowrap;color:var(--redt);max-width:100%}
+#res{container-type:inline-size}
+@supports (font-size:1cqi){.big{font-size:clamp(28px,11.5cqi,64px)}}
 .unit{font-family:Montserrat,sans-serif;font-weight:700;font-size:clamp(19px,2.2vw,24px);margin:4px 0;color:var(--head)}
 .beh{font-size:14px;color:var(--mute);margin:6px 0 18px}
 .beh.alert{color:var(--redt);font-weight:600}
