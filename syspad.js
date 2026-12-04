@@ -154,7 +154,6 @@ $('fPedir').addEventListener('submit', async e => {
   const s1 = $('pSenha').value, s2 = $('pSenha2').value;
   if (s1.length < 8) return msg($('pMsg'), 'Use uma senha com pelo menos 8 caracteres.', 'erro');
   if (s1 !== s2) return msg($('pMsg'), 'As duas senhas não são iguais.', 'erro');
-  if (!$('pUn').value) return msg($('pMsg'), 'Escolha a sua unidade.', 'erro');
   if (!cpfValido($('pCpf').value)) return msg($('pMsg'), 'CPF inválido. Confira os números.', 'erro');
   const b = $('fPedir').querySelector('button[type=submit]'); b.disabled = true; msg($('pMsg'), 'Enviando…');
   const {data, error} = await sb.auth.signUp({email: $('pEmail').value.trim(), password: s1,
